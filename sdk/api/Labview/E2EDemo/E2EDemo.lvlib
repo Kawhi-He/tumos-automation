@@ -1,0 +1,7 @@
+﻿<?xml version='1.0' encoding='UTF-8'?>
+<Library LVVersion="10008000">
+	<Property Name="NI.Lib.Icon" Type="Bin">%!#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!+Z!!!*Q(C=\:;R&lt;B."%)&lt;`!&amp;*I`1;2F3,#&gt;0-+LE^+Y6?96X#&lt;UFW3,C0&amp;IH?4TIU,?)"2CP17&lt;_#7]PBO&lt;XW*1$9AA;"AVH/X`G&gt;XZNO^^=F3M&lt;@3'\5`-BWT#@(TQT:Z[O)E7@.:^`&gt;^:]X^PI_P/[P3U/H'XL@^`"JI^`%[;B`PQ^`-,`H&lt;Z`LNQ@LLAV&lt;CT@VB?TK_`G;``I:0U^`J$&amp;&lt;88`L%SL6JPYPP!_U_XC&gt;LG\K_0PQ]@WD$_JO88B-.]?;A^@8`R`^K@(,]`%W?DNH0`,SP@DDI$ZNUIOZ&amp;B#=?O//G,N1G?K)H?K)H?K)(?K!(?K!(?K!\OK-\OK-\OK-&lt;OK%&lt;OK%&lt;OK'8BCZUI1O&gt;85G+*Y73J%G#:$!I3CY*4]+4]#1]@&amp;8#E`!E0!F0QM-1*4Q*4]+4]#1]4&amp;0#E`!E0!F0QE/K1J+FI=/4]*"?!5`!%`!%0!%0*28Q"!""M3"RE!1-"='A%`!%0!%0815]!5`!%`!%0)16]!1]!5`!%`!QJ?R+&amp;*KOI=.$'DE]$I`$Y`!Y0+37Q_0Q/$Q/D].$/4E]$I]$Y22UEI-A:Z)TQ0HC]$A]X/4Q/$Q/D]0D]"!K4]D,TH1U85/(R_!R?!Q?A]@A)95-(I0(Y$&amp;Y$"\3SO!R?!Q?A]@AI:1-(I0(Y$&amp;!D++5FZ(-G'A--A3$BU]Z,6;?5B13+UWKBV@V5+I?.N6$J(IY6"_[[M.5@5CKG[_[K;K&lt;J&lt;I*KIN4B6;&amp;53WC/LE&lt;K"X8,&lt;\"6`A#H_-T@)K0]6%X^4=0X/VWWG[XWGQW7KV77CQ7GM`HGMVGGE[H'I`('IV'Q^_*-VJP*`PXUB6^`06S_8B^=XHR_3\?0^S/,K[8W]&gt;L^.-0`2DCHUZP,M^/\_,]S_XIX=.SGQ^&gt;`&amp;?^S`&gt;R?#`^#_^'P6,\YG]9?`16P=+RVQ!!!!!</Property>
+	<Property Name="NI.Lib.Version" Type="Str">1.0.0.0</Property>
+	<Item Name="E2E Calculate.vi" Type="VI" URL="../VIs/E2E Calculate.vi"/>
+	<Item Name="E2EDemo.dll" Type="Document" URL="../E2EDemo.dll"/>
+</Library>

@@ -1,0 +1,49 @@
+LIN_description_file ;
+LIN_protocol_version = "2.0" ;
+LIN_language_version = "2.0" ;
+LIN_speed = 19.200 kbps ;
+Nodes {
+    Master:MB_LINMaster,1.0000 ms,0.0000 ms ;
+    Slaves:iStars_LINSlave;
+}
+Signals {
+    KickSnsrDetnEnb_l:1,0x0,MB_LINMaster,iStars_LINSlave;
+    Supplier_ID:3,0x0,iStars_LINSlave,MB_LINMaster;
+    Machine_ID:5,0x0,iStars_LINSlave,MB_LINMaster;
+    Chip_ID:8,0x00,iStars_LINSlave,MB_LINMaster;
+}
+Frames {
+    ID_DATA:0x00,iStars_LINSlave,2{
+        Supplier_ID,0;
+        Machine_ID,3;
+        Chip_ID,8;
+    }
+    KICK_CONTROL:0x20,MB_LINMaster,1{
+        KickSnsrDetnEnb_l,0;
+    }
+}
+Node_attributes {
+    iStars_LINSlave {
+        LIN_protocol = 2.0 ;
+        configured_NAD = 0x05 ;
+       }
+}
+Schedule_tables {
+    KickSensor {
+        KICK_CONTROL delay 10.0000 ms ;
+        ID_DATA delay 10.0000 ms ;
+    }
+}
+Signal_encoding_types {
+    KickSnsrDetnEnb_l_Sig_Type {
+        logical_value,0x00,"Disabled" ;
+        logical_value,0x01,"Enabled" ;
+    }
+    StandardPhys_Sig_Type {
+        physical_value,0,0,1.0000,0.0000 ;
+    }
+}
+Signal_representation {
+    KickSnsrDetnEnb_l_Sig_Type:KickSnsrDetnEnb_l;
+    StandardPhys_Sig_Type:Chip_ID,Machine_ID,Supplier_ID;
+}

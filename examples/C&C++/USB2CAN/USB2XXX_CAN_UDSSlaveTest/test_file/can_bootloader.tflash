@@ -1,0 +1,105 @@
+<?xml version = "1.0" encoding = "utf-8"?>
+<flow>
+ <item type="general">
+  <desc>进入扩展模式</desc>
+  <functionaddr>true</functionaddr>
+  <is_crc_cmd>false</is_crc_cmd>
+  <sid>10</sid>
+  <sub_sid>03</sub_sid>
+  <data>03 01</data>
+  <suppress_response>false</suppress_response>
+  <need_ckeck_resp>true</need_ckeck_resp>
+  <expect_resp_data>50 03</expect_resp_data>
+ </item>
+ <item type="general">
+  <desc>检查编程前提条件</desc>
+  <functionaddr>false</functionaddr>
+  <is_crc_cmd>false</is_crc_cmd>
+  <sid>31</sid>
+  <sub_sid>01</sub_sid>
+  <data>01 02 03</data>
+  <suppress_response>false</suppress_response>
+  <need_ckeck_resp>true</need_ckeck_resp>
+  <expect_resp_data>71 01 02 03 00</expect_resp_data>
+ </item>
+ <item type="general">
+  <desc>关闭DTC设置</desc>
+  <functionaddr>true</functionaddr>
+  <is_crc_cmd>false</is_crc_cmd>
+  <sid>85</sid>
+  <sub_sid>02</sub_sid>
+  <data>02</data>
+  <suppress_response>false</suppress_response>
+  <need_ckeck_resp>true</need_ckeck_resp>
+  <expect_resp_data>C5 02</expect_resp_data>
+ </item>
+ <item type="general">
+  <desc>关闭非诊断通信</desc>
+  <functionaddr>true</functionaddr>
+  <is_crc_cmd>false</is_crc_cmd>
+  <sid>28</sid>
+  <sub_sid>03</sub_sid>
+  <data>03 01</data>
+  <suppress_response>false</suppress_response>
+  <need_ckeck_resp>true</need_ckeck_resp>
+  <expect_resp_data>68 03 01</expect_resp_data>
+ </item>
+ <item type="general">
+  <desc>进入编程模式</desc>
+  <functionaddr>false</functionaddr>
+  <is_crc_cmd>false</is_crc_cmd>
+  <sid>10</sid>
+  <sub_sid>02</sub_sid>
+  <data>02</data>
+  <suppress_response>false</suppress_response>
+  <need_ckeck_resp>true</need_ckeck_resp>
+  <expect_resp_data>50 02</expect_resp_data>
+ </item>
+ <item type="delay">
+  <desc>延时</desc>
+  <value>300</value>
+ </item>
+ <item type="download">
+  <desc>程序文件下载</desc>
+  <file>E:/Projects/usb2can_lin_pwm_example/examples/C&amp;C++/USB2CAN/USB2XXX_CAN_UDSSlaveTest/test_file/uds_can_app.bin</file>
+  <crc_type>CRC32</crc_type>
+  <crc_width>32</crc_width>
+  <crc_poly>0x04c11db7</crc_poly>
+  <crc_init>0xffffffff</crc_init>
+  <crc_xorout>0xffffffff</crc_xorout>
+  <crc_refin>1</crc_refin>
+  <crc_refout>1</crc_refout>
+  <mem_type>1</mem_type>
+  <sid>34</sid>
+  <sub_sid>00</sub_sid>
+  <addresssize>4</addresssize>
+  <startaddr>0x80000000</startaddr>
+  <lengthsize>4</lengthsize>
+  <erase_ecu_memory_mode>1</erase_ecu_memory_mode>
+  <erase_ecu_memory_para>31 01 FF 00</erase_ecu_memory_para>
+  <erase_ecu_timeout>10000</erase_ecu_timeout>
+  <ever_file_block_delay>0</ever_file_block_delay>
+  <file_blocks_enable>0,1;1,0;2,0;3,0;4,0;5,0;6,0;7,0;8,0;9,0;10,0;11,0;12,0;13,0;14,0;15,0;16,0;17,0;18,0;19,0;20,0;21,0;22,0;23,0;24,0;25,0;26,0;27,0;28,0;29,0;30,0;31,0;32,0;33,1;34,1;35,1;36,1;37,1;38,1;39,1;40,1;41,0;42,0;43,0;44,0;45,1;46,1;47,1;48,1;49,1;50,0;51,0;52,0;53,1;54,0;55,0;56,0;57,1;58,1;59,0;60,0;61,1;62,0;63,0;64,0;65,0;66,0;67,0;68,0;69,0;70,0;71,0;72,0;73,1;74,1;75,0;76,0;77,1;78,0;79,0;80,0;81,0;82,0;83,0;84,0;85,1;86,1;87,1;88,1;89,1;90,1;91,0;92,0;93,1;94,1;95,1;96,1;97,1;98,1;99,1;100,1;101,1;102,1;103,1;104,1;105,1;106,1;107,1;108,1;109,1;110,1;111,1;112,1;113,1;114,1;115,1;116,1;117,1;118,1;119,1;120,1;121,1;122,0;123,0;124,0;125,0;126,0;127,0</file_blocks_enable>
+  <expect_erase_resp_data>71 01 FF 00 00</expect_erase_resp_data>
+  <expect_crc_resp_data>71 01 02 02 00</expect_crc_resp_data>
+  <crc_check_enable>false,false,true</crc_check_enable>
+  <crc_para1>37</crc_para1>
+  <crc_para2>31 01 F1 A0</crc_para2>
+  <crc_para3>31 01 02 02</crc_para3>
+ </item>
+ <item type="general">
+  <desc>ECU复位</desc>
+  <functionaddr>true</functionaddr>
+  <is_crc_cmd>false</is_crc_cmd>
+  <sid>11</sid>
+  <sub_sid>01</sub_sid>
+  <data>01</data>
+  <suppress_response>false</suppress_response>
+  <need_ckeck_resp>true</need_ckeck_resp>
+  <expect_resp_data>51 01</expect_resp_data>
+ </item>
+ <item type="delay">
+  <desc>延时</desc>
+  <value>300</value>
+ </item>
+</flow>

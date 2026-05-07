@@ -1,0 +1,10 @@
+Linux系统：
+1，使用“mkdir build”指令在程序目录创建一个build目录，并用“cd build”指令进入该目录
+2，执行“cmake ..”命令
+3，再执行“make”命令即可，编译成功后会在当前目录下生产库文件
+
+Mac系统：
+如果是x86处理器，操作步骤跟Linux系统上的操作步骤一样，如果是ARM处理器，操作步骤如下：
+1，使用“mkdir build”指令在程序目录创建一个build目录，并用“cd build”指令进入该目录
+2，执行“cmake -DCMAKE_OSX_ARCHITECTURES='arm64;x86_64' ..”命令
+3，再执行“make”命令即可，编译成功后会在当前目录下生产库文件

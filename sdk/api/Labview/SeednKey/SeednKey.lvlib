@@ -1,0 +1,7 @@
+﻿<?xml version='1.0' encoding='UTF-8'?>
+<Library LVVersion="10008000">
+	<Property Name="NI.Lib.Icon" Type="Bin">%!#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!+Z!!!*Q(C=\:;R&lt;B."%)&lt;`%#2I`1;22?&gt;S8M(V&gt;8[&amp;+2#^WSC6CSB+!51D7;+-Z#;&gt;+6R1UETFXBWV8_(Y&lt;LU8/U*W1!*"Q;TH@0@0TMRX?_O4J7+PJ:&gt;KHT/&gt;MB(R.]&gt;NN/\C3[I]]78Z&gt;)=3Z[2)P8?43LS&gt;^`H,P?^33[6FD&gt;&gt;K"`H,Q`R&gt;S_0^FU?NZ$@TY\9_@@^.C4@U&lt;0&lt;7^M?WK8T.%_PD@-`\`#I8&lt;]NVU?:NC?^G`TC;NL``:J`4\K..W_=@M&gt;L`@`RPRE?H^^^I@=J_ZO&gt;^_?SE0WT3G&lt;I8%:ZYY)[&lt;OF#&lt;[)G?[)G?[)E?[)%?[)%?[)(O[)\O[)\O[)ZO[):O[):O[):?"LL1B3ZU6C6JHD2+CC9&amp;EMGA+$EE0!F0QJ0Q=+G%*_&amp;*?"+?B)=J3HA3HI1HY5FY3&amp;0#E`!E0!F0QE/J1J*FI-/4]&amp;"?!5`!%`!%0!%0,28Q"!""M["Q5!1-"=(A*/!*?!)?4B8Q"$Q"4]!4]""7Q"0Q"$Q"4]"$3FG6+$4&gt;1)?(-H*Y("[(R_&amp;R?#ANB]@B=8A=(I?(&gt;H*Y("Y(QGHI&amp;!&gt;"4J)TQ&lt;FQ?"Q?PO4Q/$Q/D]0D]"!K4]D,SH1UX5#(R_!R?!Q?A]@AI91-(I0(Y$&amp;Y$"\+SO!R?!Q?A]@AI:5-(I0(Y$&amp;!D+;UFV(-3$1G'9,"Q[@M&amp;CN0+1K*F3(6T;O[+65XG_IG5NU=KA^&gt;^7'K0C46R6&gt;&gt;6.8&amp;5FU%V:N4B6;&amp;57WCGNR.V*&lt;D"F`B#XS'4`%*0M;(_+",`=U4N^ON.JO.6KO6&amp;IO&amp;:L/:JN/J*J/*RO/RBM/B"I0"Y^_*#]&lt;/TPLXUC8H_0H.^NP^\?TDQX6__(QV?`]QZRL^V;@&gt;H0-&lt;8&gt;T&gt;[O,_?PTO[^6C=4`0NX&gt;&gt;`&amp;?^K`@F]&lt;XU,\Q&lt;^5,NQ&gt;]QVOA\`&gt;#N/A!!!!!</Property>
+	<Property Name="NI.Lib.Version" Type="Str">1.0.0.0</Property>
+	<Item Name="Generate Key Ex.vi" Type="VI" URL="../VIs/Generate Key Ex.vi"/>
+	<Item Name="SeednKey.dll" Type="Document" URL="../../../../../examples/C&amp;C++/KeyGenDll_GenerateKeyEx/SeednKey.dll"/>
+</Library>

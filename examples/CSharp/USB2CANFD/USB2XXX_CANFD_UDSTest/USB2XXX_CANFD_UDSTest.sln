@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "USB2XXX_CANFD_UDSTest", "USB2XXX_CANFD_UDSTest\USB2XXX_CANFD_UDSTest.csproj", "{E8878F67-C69F-4BE1-8DA8-CBF9BB88923B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E8878F67-C69F-4BE1-8DA8-CBF9BB88923B}.Debug|x86.ActiveCfg = Debug|x86
+		{E8878F67-C69F-4BE1-8DA8-CBF9BB88923B}.Debug|x86.Build.0 = Debug|x86
+		{E8878F67-C69F-4BE1-8DA8-CBF9BB88923B}.Release|x86.ActiveCfg = Release|x86
+		{E8878F67-C69F-4BE1-8DA8-CBF9BB88923B}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "USB2XXX_SENT_SlaveTest", "USB2XXX_SENT_SlaveTest\USB2XXX_SENT_SlaveTest.vbproj", "{C5BE2632-A90E-4171-944C-B32C6DD498F5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C5BE2632-A90E-4171-944C-B32C6DD498F5}.Debug|x86.ActiveCfg = Debug|x86
+		{C5BE2632-A90E-4171-944C-B32C6DD498F5}.Debug|x86.Build.0 = Debug|x86
+		{C5BE2632-A90E-4171-944C-B32C6DD498F5}.Release|x86.ActiveCfg = Release|x86
+		{C5BE2632-A90E-4171-944C-B32C6DD498F5}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
